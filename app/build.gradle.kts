@@ -1,3 +1,5 @@
+import java.util.Properties
+
 plugins {
     id("com.android.application")
     id("org.jetbrains.kotlin.android")
@@ -18,8 +20,10 @@ android {
         // API key dibaca dari gradle.properties (youtube.api.key)
         // dan juga bisa diganti dari dalam aplikasi (Settings).
         val secretsFile = rootProject.file("secrets.properties")
-        val secretProperties = java.util.Properties().apply {
-            if (secretsFile.exists()) secretsFile.inputStream().use { load(it) }
+        val secretProperties = Properties().apply {
+            if (secretsFile.exists()) {
+                secretsFile.inputStream().use { input -> this.load(input) }
+            }
         }
         val ytKey = providers.gradleProperty("youtube.api.key")
             .orElse(providers.environmentVariable("YOUTUBE_API_KEY"))
