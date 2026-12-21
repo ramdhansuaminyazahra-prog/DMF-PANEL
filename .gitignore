@@ -1,0 +1,10 @@
+# Gradle / Android build output
+.gradle/
+**/build/
+local.properties
+*.iml
+.idea/
+.DS_Store
+
+# Do not commit secrets
+secrets.properties
