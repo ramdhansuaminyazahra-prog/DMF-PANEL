@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="dm_background">#0B0B10</color>
+    <color name="dm_surface">#16161E</color>
+    <color name="dm_accent">#1DB954</color>
+    <color name="dm_accent2">#8B5CF6</color>
+    <color name="dm_accent3">#EC4899</color>
+    <color name="dm_text">#FFFFFF</color>
+    <color name="dm_text_secondary">#B3B3B3</color>
+</resources>
